@@ -1,0 +1,20 @@
+{
+  "ai/smith.js": "SMITH_AUTH_TOKEN",
+  "search/searchgd.js": "GD_SECRET",
+  "stalker/levelgd.js": "GD_SECRET",
+  "stalker/stalkgd.js": "GD_SECRET",
+  "tools/aiagent.js": "OPENROUTER_API_KEY",
+  "tools/ffguest.js": "FFGUEST_SECRET",
+  "tools/mcstalk.js": "DASHX_APIKEY",
+  "tools/sstablet.js": "NEXADEV_APIKEY",
+  "game/battleshipmp.js": "BOARDGAME_API_KEY",
+  "game/quoridormp.js": "BOARDGAME_API_KEY",
+  "image/applemusic.js": "IMAGE_UPLOAD_KEY",
+  "tools/ai-imgprompt.js": "IMG_PROMPT_TOKEN",
+  "tools/musikapaini.js": "IMAGE_UPLOAD_KEY",
+  "tools/qrcustom.js": "IMAGE_UPLOAD_KEY",
+  "tools/pastebin.js": "PASTEBIN_API_KEY",
+  "info/callingcode.js": "LOLHUMAN_API_KEY",
+  "ai/roboguru.js": "LOLHUMAN_API_KEY",
+  "tools/uppastebin.js": "PASTEBIN_API_KEY"
+}
